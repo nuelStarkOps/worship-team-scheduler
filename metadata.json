@@ -1,0 +1,5 @@
+{
+  "name": "Worship Team Scheduler",
+  "description": "A single-page web app for scheduling a church worship team roster for a given month.",
+  "requestFramePermissions": []
+}
